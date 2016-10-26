@@ -1,4 +1,14 @@
 # Some Reference
-* 網頁參考            <http://www.webdesigns.com.tw/list_web.asp>
-* 網站評論            <http://jimmysu.logdown.com/posts/745529-milion-dollar-online-shop>
+* 網頁參考 <http://www.webdesigns.com.tw/list_web.asp> [做品牌購物需要花到一百萬嗎?]
+* 網站評論 <http://jimmysu.logdown.com/posts/745529-milion-dollar-online-shop>
 * Modern Web 上課影片 <http://www.ithome.com.tw/videos/modernweb2016>
+* Modern Web 上課投影片 <http://modernweb.tw/agenda.html#content>
+* 網站模板參考 <http://reeoo.com/>
+* 比稿 Idea <http://www.motive.com.tw/?p=9063>
+* 網頁設計功能收費參考 <http://www.jddt.tw/jlweb/c1.html?gclid=CjwKEAjws5zABRDqkoOniLqfywESJACjdoiGdJx8A5OHdGYL6QWZUFXzcXeRt3dGJ2gWq6P1Qg9W4xoC6jLw_wcB>
+
+
+
+# Tools Download
+* MS SQL 2016 <https://www.microsoft.com/zh-TW/download/details.aspx?id=52679>
+* VS 2015 <https://www.visualstudio.com/vs/community/>
