@@ -4,3 +4,6 @@
 * 峰哥: React & jQuery
 * Jason: Angular2 & jQuery
 * 後端: Try PHP
+
+
+[API_1](http://payment.camerabay.tv/payment/getDonationInfo/ch000059)
