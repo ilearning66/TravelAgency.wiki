@@ -6,7 +6,7 @@
 * 後端: Try PHP
 
 預定日期 : 11/5、6 (日) 早上 
-測試Jquery與js framework的差異
+測試Jquery與js framework的差異  
 實作內容:實作三頁頁面切換  
 1. 取資料 (G提供API)  
 2. 切換頁面  
