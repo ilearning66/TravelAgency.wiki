@@ -6,4 +6,4 @@
 * 後端: Try PHP
 
 
-[API_1](http://payment.camerabay.tv/payment/getDonationInfo/ch000059)
+[API_1 : http://payment.camerabay.tv/payment/getDonationInfo/ch000059](http://payment.camerabay.tv/payment/getDonationInfo/ch000059)
