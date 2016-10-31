@@ -21,10 +21,11 @@
    2. 切換頁面  
    3. 自訂版面  
 
-* 雞: Vue & jQuery
-* 峰哥: React & jQuery
-* Jason: Angular2 & jQuery
-* 後端: Try PHP 
+   * 雞: Vue & jQuery
+   * 峰哥: React & jQuery
+   * Jason: Angular2 & jQuery
+   * 後端: Try PHP 
 
 API_1 : [http://payment.camerabay.tv/payment/getDonationInfo/ch000059](http://payment.camerabay.tv/payment/getDonationInfo/ch000059)
 
+暫定11/6(日) 約早上討論設計師、js framework測試討論
