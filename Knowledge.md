@@ -7,6 +7,7 @@
 * 比稿 Idea [比稿的3個原則跟5個不](http://www.motive.com.tw/?p=9063)
 * 網頁設計功能收費參考 [link](http://www.jddt.tw/jlweb/c1.html?gclid=CjwKEAjws5zABRDqkoOniLqfywESJACjdoiGdJx8A5OHdGYL6QWZUFXzcXeRt3dGJ2gWq6P1Qg9W4xoC6jLw_wcB)
 * JavaScipt教學影片 [link](https://egghead.io/courses)  
+
 ***
 
 
