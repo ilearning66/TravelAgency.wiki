@@ -13,9 +13,9 @@
 
 5. 工作分配
    - David、Big Bear:用iearning66帳號申辦AWS(linux環境)，並Laravel New Project，看是用SVN版控或是github(若用github)就付費隱藏處理；
-   - David、Big Bear、CC : Study & Imlementation Laravel
+   - David、Big Bear、CC : Study & Implementation Laravel
    - CC: Spec
-   - Chicken、Jason、Arron : Study & Imlementation React
+   - Chicken、Jason、Arron : Study & Implementation React
 
 6. 備註
    - 版控資料夾規則參照Project建立方式(Laravel、React)
